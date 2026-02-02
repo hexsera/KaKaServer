@@ -13,7 +13,7 @@
 ## 2. 주요 기술 및 구현 상세
 
 ### 구동 화면
-
+<img width="749" height="622" alt="Image" src="https://github.com/user-attachments/assets/f34dcea1-1c73-4299-ae65-34f68e7b702f" />
 
 ### 주요 파일
 * **clinet2.py**: 채팅 GUI 클라이언트 프로그램. Gemini 를 통해 바이브 코딩으로 만들어 졌습니다.
@@ -26,10 +26,10 @@
   - loginData.txt: 회원 가입 데이터 파일
 
 ### 서버 구조
-
+<img width="1280" height="720" alt="Image" src="https://github.com/user-attachments/assets/0e42386f-798c-49b5-838a-c694502a2aaf" />
 
 ### 메시지 스레드 생성 구조
-
+<img width="1280" height="720" alt="Image" src="https://github.com/user-attachments/assets/53bdc07e-d260-447b-8df1-c49eaeffc355" />
 
 
 ---
